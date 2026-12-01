@@ -24,6 +24,10 @@ Run the steps in order, and open a new terminal only after step 5.
 7. `gh auth login && gh auth setup-git`
 8. Grant Hammerspoon Accessibility permission and sign in to Claude Code, 1Password, etc.
 
+## Claude Code memory
+
+Claude Code's per-project memory lives in `~/.claude/projects/<project-path>/memory`, which is not part of this repo and is lost if `~/.claude` is reset. For projects that live in a vault, the memory is stored inside the vault (`claude/memory/`, backed by iCloud) and that `memory` folder is a symlink to it. The vault documents how to recreate the link (`meta/vault-layout.md`). Memory for other projects (this repo, `~`) stays under `~/.claude` and is covered only by Time Machine.
+
 ## Manually installed software
 
 Not available through Homebrew or the App Store, so it isn't in the Brewfile:
