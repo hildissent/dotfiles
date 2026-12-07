@@ -53,4 +53,4 @@ files into `~/.config`, `~/.cache`, `~/.local/share`, and `~/.local/state`.
 Only redirects that work in every use case (not just from a shell) belong here; otherwise data stays
 where the tool expects it, so nothing is duplicated (e.g. npm's cache stays in `~/.npm`).
 Code projects live in `~/Developer`, web content in `~/Sites`. Non-iCloud personal content
-(`~/Books`, `~/VTT Assets`) intentionally lives in `~`.
+(`~/Books`, `~/VTT`) intentionally lives in `~`.
